@@ -76,9 +76,8 @@ export function buildWhatsAppUrl(phone: string, serviceTitle: string, price?: st
     ? `Сәлеметсіз бе! «${serviceTitle}» (${price}) қызметін сатып алғым келеді.`
     : `Сәлеметсіз бе! «${serviceTitle}» қызметі бойынша кеңес алып, сатып алғым келеді.`;
   const encoded = encodeURIComponent(text);
-  return digits
-    ? `https://wa.me/${digits}?text=${encoded}`
-    : `https://api.whatsapp.com/send?text=${encoded}`;
+  const finalDigits = digits || '77079750160';
+  return `https://wa.me/${finalDigits}?text=${encoded}`;
 }
 
 interface ServicePageProps {
