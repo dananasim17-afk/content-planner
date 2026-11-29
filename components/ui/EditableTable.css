@@ -1,0 +1,95 @@
+.editable-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.editable-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 460px;
+}
+
+.editable-table th {
+  text-align: left;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--color-burgundy);
+  background-color: var(--color-burgundy-soft);
+  padding: 0.7rem 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.editable-table th:first-child {
+  width: 42px;
+  text-align: center;
+  border-top-left-radius: var(--radius-sm);
+}
+
+.editable-table th:last-child {
+  border-top-right-radius: var(--radius-sm);
+}
+
+.editable-table td {
+  padding: 0.45rem 0.4rem;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.editable-table-index {
+  text-align: center;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.editable-table-cell-input {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0.5rem 0.65rem;
+  font-size: var(--text-sm);
+  color: var(--color-text-primary);
+  background-color: transparent;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.editable-table-cell-input:hover:not(:disabled) {
+  background-color: var(--color-surface-subtle);
+}
+
+.editable-table-cell-input:focus {
+  outline: none;
+  background-color: var(--color-surface);
+  border-color: var(--color-burgundy);
+}
+
+.editable-table-cell-input:disabled {
+  color: var(--color-text-secondary);
+  cursor: not-allowed;
+}
+
+.editable-table-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-top: var(--space-4);
+}
+
+.editable-table-del-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  background: none;
+  color: var(--color-text-muted);
+}
+
+.editable-table-del-btn:hover {
+  background-color: var(--color-red-soft);
+  color: var(--color-red);
+}
